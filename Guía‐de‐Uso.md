@@ -26,3 +26,12 @@ El sistema automáticamente:
 [14:30:22] ✅ Restauración completada
 [14:30:45] ✅ CHECKDB: Sin errores
 [14:30:47] ✅ Proceso completado (46 segundos)
+
+### 6. Consultar Logs
+En `logs/`: `.log` (cronológico) y `.json` (estructurado)
+
+| Ícono | Significado |
+|:-----:|------------|
+| ✅ | Éxito |
+| ❌ | Error |
+| 🔄 | En progreso |
