@@ -12,7 +12,7 @@
 
 ## Instalación
 
-git clone https://github.com/[usuario]/sql-safebridge.git
+git clone https://github.com/UPT-FAING-EPIS/proyecto-si783-2026-i-u1-generar_backup_prueba_restauracion.git
 cd sql-safebridge
 python main.py
 
