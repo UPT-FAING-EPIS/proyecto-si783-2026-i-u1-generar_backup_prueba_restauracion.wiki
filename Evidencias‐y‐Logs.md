@@ -1,14 +1,13 @@
-# 📊 Evidencias y Logs
-
+📊 Evidencias y Logs
 Cada ejecución genera dos archivos en `logs/`.
-
-## Formato .log
+Formato .log
+```
 [2026-04-29 22:22:01] [INFO] === SQL-SafeBridge ===
 [2026-04-29 22:22:15] [INFO] Backup completado (156 MB)
 [2026-04-29 22:22:45] [INFO] CHECKDB: Sin errores
 [2026-04-29 22:22:47] [INFO] === ÉXITO === (46 segundos)
-
-## Formato .json
+```
+Formato .json
 ```json
 {
   "database": "VentasDB",
@@ -20,19 +19,15 @@ Cada ejecución genera dos archivos en `logs/`.
   },
   "final_status": "success"
 }
-## Estados
-
-| Estado            | Significado                              |
-|-------------------|-------------------------------------------|
-| success           | Backup válido y restaurable              |
-| validation_failed | CHECKDB encontró errores                 |
-| restore_failed    | No se pudo restaurar                     |
-| backup_failed     | No se generó el backup                  |
-
+```
+Estados
+Estado	Significado
+success	Backup válido y restaurable
+validation_failed	CHECKDB encontró errores
+restore_failed	No se pudo restaurar
+backup_failed	No se generó el backup
 ---
-
-## Wiki 9: Guía-de-Contribución
-
+Wiki 9: Guía-de-Contribución
 ```markdown
 # 🤝 Guía de Contribución
 
@@ -58,3 +53,4 @@ Cada ejecución genera dos archivos en `logs/`.
 | `docs` | Documentación |
 
 **Ejemplo:** `feat(backup): implementar naming automático`
+```
